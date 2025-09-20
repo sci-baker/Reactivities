@@ -1,0 +1,96 @@
+body {
+    background-color: #176be9 !important;
+}
+
+/* --- Modern Calendar Styling --- */
+
+/* Main container for the calendar */
+.react-calendar {
+    width: 100% !important;
+    border: none !important;
+    border-radius: 12px !important; /* Rounded corners to match cards */
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08) !important; /* Soft shadow */
+    padding: 15px;
+    background-color: white !important;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+}
+
+/* Hide the default underline on weekday abbreviations */
+.react-calendar abbr[title] {
+    text-decoration: none;
+}
+
+/* Styling for the top navigation bar (arrows and month/year label) */
+.react-calendar__navigation {
+    display: flex;
+    height: 44px;
+    margin-bottom: 1em;
+}
+
+.react-calendar__navigation button {
+    min-width: 44px;
+    background: none;
+    border: none;
+    font-size: 20px;
+    cursor: pointer;
+    border-radius: 8px;
+    transition: background-color 0.3s ease;
+}
+
+.react-calendar__navigation button:hover {
+    background-color: #f0f2f5; /* Light grey background on hover */
+}
+
+.react-calendar__navigation button:disabled {
+    background-color: #f0f2f5;
+    opacity: 0.7;
+}
+
+/* Styling for all day tiles */
+.react-calendar__tile {
+    max-width: 100%;
+    text-align: center;
+    padding: 0.75em 0.5em;
+    background: none;
+    border-radius: 8px; /* Rounded corners for each day */
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Fade out days from previous/next months */
+.react-calendar__tile--neighboringMonth {
+    color: #b0b0b0;
+}
+
+/* Hover effect for days */
+.react-calendar__tile:enabled:hover,
+.react-calendar__tile:enabled:focus {
+    background-color: #e6e6e6;
+}
+
+/* Style for "Today's" date */
+.react-calendar__tile--now {
+    background: #e6f7ff; /* A very light blue to indicate today */
+    color: #23a6d5;
+    font-weight: bold;
+}
+
+.react-calendar__tile--now:enabled:hover,
+.react-calendar__tile--now:enabled:focus {
+    background: #d4f0ff; /* A slightly darker blue on hover */
+}
+
+/* Style for the ACTIVE/SELECTED date */
+.react-calendar__tile--active {
+    background: #23a6d5 !important; /* The main theme color! */
+    color: white !important;
+    font-weight: bold;
+}
+
+.react-calendar__tile--active:enabled:hover,
+.react-calendar__tile--active:enabled:focus {
+    background: #23a6d5 !important; /* A darker shade on hover */
+}
